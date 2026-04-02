@@ -8,13 +8,13 @@
 #ifndef kernelpatchfinder64_iOS18_hpp
 #define kernelpatchfinder64_iOS18_hpp
 
-#include "kernelpatchfinder64_iOS16.hpp"
+#include "kernelpatchfinder64_iOS17.hpp"
 
 namespace tihmstar {
 namespace patchfinder {
-    class kernelpatchfinder64_iOS18 : public kernelpatchfinder64_iOS16{
+    class kernelpatchfinder64_iOS18 : public kernelpatchfinder64_iOS17{
     public:
-        using kernelpatchfinder64_iOS16::kernelpatchfinder64_iOS16;
+        using kernelpatchfinder64_iOS17::kernelpatchfinder64_iOS17;
         virtual loc_t find_vm_pages() override;
     };
 }
