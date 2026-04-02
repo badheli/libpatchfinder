@@ -23,7 +23,8 @@ libpatchfinder_kernelpatchfinder64_la_SOURCES =	kernelpatchfinder64.cpp \
                                                 kernelpatchfinder64_iOS13.cpp \
                                                 kernelpatchfinder64_iOS15.cpp \
                                                 kernelpatchfinder64_iOS16.cpp \
-                                                kernelpatchfinder64_iOS17.cpp
+                                                kernelpatchfinder64_iOS17.cpp \
+                                                kernelpatchfinder64_iOS18.cpp
 
 noinst_LTLIBRARIES += libpatchfinder_kernelpatchfinder32.la
 libpatchfinder_kernelpatchfinder_la_LIBADD += libpatchfinder_kernelpatchfinder32.la

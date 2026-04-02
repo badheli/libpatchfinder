@@ -15,6 +15,7 @@
 #include "kernelpatchfinder64_iOS15.hpp"
 #include "kernelpatchfinder64_iOS16.hpp"
 #include "kernelpatchfinder64_iOS17.hpp"
+#include "kernelpatchfinder64_iOS18.hpp"
 
 using namespace std;
 using namespace tihmstar;
@@ -29,7 +30,10 @@ kernelpatchfinder64 *kernelpatchfinder64::make_kernelpatchfinder64(machopatchfin
     info("Kernel version: %s",version.c_str());
     uint32_t vers = atoi(version.c_str());
 
-    if (vers > 10000) {
+    if (vers > 11000) {
+        info("Detected iOS 18 kernel");
+        return new kernelpatchfinder64_iOS18(std::move(helper));
+    }else if (vers > 10000) {
         info("Detected iOS 17 kernel");
         return new kernelpatchfinder64_iOS17(std::move(helper));
     }else if (vers > 8700) {
