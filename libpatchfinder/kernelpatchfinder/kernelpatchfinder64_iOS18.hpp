@@ -16,6 +16,9 @@ namespace patchfinder {
     public:
         using kernelpatchfinder64_iOS17::kernelpatchfinder64_iOS17;
         virtual loc_t find_vm_pages() override;
+        virtual loc_t find_vm_page_array_beginning_addr() override;
+        virtual loc_t find_vm_page_array_ending_addr() override;
+        virtual loc_t find_vm_first_phys_ppnum() override;
     };
 }
 }
